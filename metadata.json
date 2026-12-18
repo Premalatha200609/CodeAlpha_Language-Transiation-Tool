@@ -1,0 +1,6 @@
+{
+  "name": "SmartTranslate – AI Language Translation Tool",
+  "description": "AI-powered multilingual translation studio for accurate, context-preserving translation across global and Indian languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
